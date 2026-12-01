@@ -92,6 +92,51 @@
           "download_size_bytes": 5341840
         }
       }
+    },
+    "4.5.0": {
+      "channel": "stable",
+      "targets": {
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/leanprover/elan/releases/download/v4.5.0/elan-aarch64-apple-darwin.tar.gz",
+          "sha256": "168e74a381e01c4d6d322f04dc72ab08fec416cbfb3aaa7805f209231f61acf6",
+          "binaries": {
+            "elan": "bin/elan"
+          },
+          "download_size_bytes": 2228884
+        },
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/leanprover/elan/releases/download/v4.5.0/elan-aarch64-unknown-linux-gnu.tar.gz",
+          "sha256": "bcbd317af7c5b6a14c55cbaa601045f4bd2513ec36ae38cc0764bd894e270695",
+          "binaries": {
+            "elan": "bin/elan"
+          },
+          "download_size_bytes": 5465029
+        },
+        "x86_64-apple-darwin": {
+          "url": "https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-apple-darwin.tar.gz",
+          "sha256": "bc2d0b6e303237480fe03080469f758748775a3f84d84c979e6ecce0517f425e",
+          "binaries": {
+            "elan": "bin/elan"
+          },
+          "download_size_bytes": 2365881
+        },
+        "x86_64-pc-windows-msvc": {
+          "url": "https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-pc-windows-msvc.zip",
+          "sha256": "299606d5465efeb44be5601366c4867e668ca0bad96cf3d4e25654f8e271853c",
+          "binaries": {
+            "elan": "bin/elan.exe"
+          },
+          "download_size_bytes": 2606792
+        },
+        "x86_64-linux-gnu": {
+          "url": "https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz",
+          "sha256": "797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4",
+          "binaries": {
+            "elan": "bin/elan"
+          },
+          "download_size_bytes": 5350019
+        }
+      }
     }
   },
   "license": "Apache-2.0"
