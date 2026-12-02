@@ -3,40 +3,40 @@
   "author": "odin-lang",
   "repository": "https://github.com/odin-lang/Odin",
   "versions": {
-    "dev-2026-11a": {
+    "dev-2026-12": {
       "channel": "nightly",
       "targets": {
         "x86_64-linux-gnu": {
-          "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-11a/odin-linux-amd64-dev-2026-11a.tar.gz",
-          "sha256": "65c9f6e97d6f8a30930e151f270ce5aeaa98fe8b2ba49fe067394e2af04f7618",
+          "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-linux-amd64-dev-2026-12.tar.gz",
+          "sha256": "ba6a84b22abf05827792352b859a573ddca5c25c7fd1743ca9194609b11fec01",
           "binaries": {
             "odin": "bin/odin"
           },
-          "download_size_bytes": 76175813
+          "download_size_bytes": 76874580
         },
         "aarch64-linux-gnu": {
-          "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-11a/odin-linux-arm64-dev-2026-11a.tar.gz",
-          "sha256": "5bdba22447ea46a99765235e401c2ad83930f967f987aab1531ed76c3aa7ea3b",
+          "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-linux-arm64-dev-2026-12.tar.gz",
+          "sha256": "5355be842234b095c9ba3389f41f269aa8f207046b0027de263fec18f106d935",
           "binaries": {
             "odin": "bin/odin"
           },
-          "download_size_bytes": 74227989
+          "download_size_bytes": 74905187
         },
         "aarch64-apple-darwin": {
-          "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-11a/odin-macos-arm64-dev-2026-11a.tar.gz",
-          "sha256": "fa10eee280c8786758e3ff0b8fdd9355e1c9447b1f0b8c72764e25ee4ebc3e22",
+          "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-macos-arm64-dev-2026-12.tar.gz",
+          "sha256": "bb143e9cfcab34212fe431d40d8b728d75e6d1fd6491d7c0fa91cf97e07ec1fe",
           "binaries": {
             "odin": "bin/odin"
           },
-          "download_size_bytes": 60827906
+          "download_size_bytes": 61515653
         },
         "x86_64-pc-windows-gnu": {
-          "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-11a/odin-windows-amd64-dev-2026-11a.zip",
-          "sha256": "259effedf2997293c8fa4a5e497496f8ebce9f826652d9dd353a9dd2113c31fd",
+          "url": "https://github.com/odin-lang/Odin/releases/download/dev-2026-12/odin-windows-amd64-dev-2026-12.zip",
+          "sha256": "d2eb99e47200927217e45a7be8de807178bf635111ff43041795290fa2ddaea8",
           "binaries": {
             "odin": "bin/odin.exe"
           },
-          "download_size_bytes": 162310651
+          "download_size_bytes": 163051966
         }
       }
     }
