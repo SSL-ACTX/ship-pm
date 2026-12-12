@@ -137,6 +137,51 @@
           "download_size_bytes": 989161484
         }
       }
+    },
+    "4.37.0-rc2": {
+      "channel": "prerelease",
+      "targets": {
+        "x86_64-apple-darwin": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0-rc2/lean-4.37.0-rc2-darwin.zip",
+          "sha256": "d2275271cb86efc08ce89a7f488be8e29f3a0fc95bddc5aab147e7cb78f9ab13",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 987249718
+        },
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0-rc2/lean-4.37.0-rc2-darwin_aarch64.zip",
+          "sha256": "558dbe834941f66063a9991f6a875a75680ffc430d6ac098e7f264caaed273e0",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 973655868
+        },
+        "x86_64-linux-gnu": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0-rc2/lean-4.37.0-rc2-linux.zip",
+          "sha256": "53192a6655ca09b5192b0e7cf13b098ec15c85e293dfcff71736f3dfe8602f5b",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 1017690180
+        },
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0-rc2/lean-4.37.0-rc2-linux_aarch64.zip",
+          "sha256": "3b017d17c1919961aed70a7ab048d9120a107ef8e3b2633a23f9aeb737a48355",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 1021800837
+        },
+        "x86_64-pc-windows-gnu": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0-rc2/lean-4.37.0-rc2-windows.zip",
+          "sha256": "a5f217beef1560114b884b732753c5ec20d92194af381fb2bcec5e01c7ab8579",
+          "binaries": {
+            "lean4": "bin/lean4.exe"
+          },
+          "download_size_bytes": 991785494
+        }
+      }
     }
   },
   "homepage": "https://lean-lang.org",
