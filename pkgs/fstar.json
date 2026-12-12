@@ -227,6 +227,51 @@
           "download_size_bytes": 280565390
         }
       }
+    },
+    "2026.12.06": {
+      "channel": "stable",
+      "targets": {
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.06/fstar-v2026.12.06-Darwin-arm64.tar.gz",
+          "sha256": "90b254921d81701b59f2db2840c412357a05df50dcf948d3586b47701c3e3580",
+          "binaries": {
+            "fstar": "bin/fstar"
+          },
+          "download_size_bytes": 237772661
+        },
+        "x86_64-apple-darwin": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.06/fstar-v2026.12.06-Darwin-x86_64.tar.gz",
+          "sha256": "13ed8e6ada6d505cfa4cf8e68016a5cf2ec62d67518e7677f47b1ee60915fd7e",
+          "binaries": {
+            "fstar": "bin/fstar"
+          },
+          "download_size_bytes": 237149687
+        },
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.06/fstar-v2026.12.06-Linux-aarch64.tar.gz",
+          "sha256": "82f1f13333d74cbdf26f42abccf5fd596aa342d2d0234b0bc0a9b9d4e4ac3728",
+          "binaries": {
+            "fstar": "bin/fstar"
+          },
+          "download_size_bytes": 257026140
+        },
+        "x86_64-linux-gnu": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.06/fstar-v2026.12.06-Linux-x86_64.tar.gz",
+          "sha256": "c51cf31f46173382d4897ed63289338bef9b89b28b686b52bcaf2b77d2486512",
+          "binaries": {
+            "fstar": "bin/fstar"
+          },
+          "download_size_bytes": 251696257
+        },
+        "x86_64-pc-windows-gnu": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.06/fstar-v2026.12.06-Windows_NT-x86_64.zip",
+          "sha256": "10fabe90a91840d7b3c0b112c06df6e407275064c15e4dc2800a3031a4c79da4",
+          "binaries": {
+            "fstar": "bin/fstar.exe"
+          },
+          "download_size_bytes": 282174070
+        }
+      }
     }
   },
   "homepage": "https://fstar-lang.org",
