@@ -797,6 +797,59 @@
           "download_size_bytes": 27815418
         }
       }
+    },
+    "0.2026.12.11.db8bdff": {
+      "channel": "prerelease",
+      "targets": {
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/verus-lang/verus/releases/download/release/rolling/0.2026.12.11.db8bdff/verus-0.2026.12.11.db8bdff-arm64-linux.zip",
+          "sha256": "5a68b2240ea7ee8397605d6a393428cb918346f566a52346e45bcd3ac70427a7",
+          "binaries": {
+            "verus": "bin/verus"
+          },
+          "download_size_bytes": 39511742
+        },
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/verus-lang/verus/releases/download/release/rolling/0.2026.12.11.db8bdff/verus-0.2026.12.11.db8bdff-arm64-macos.zip",
+          "sha256": "369f8f22245a8146ee24ae25218943e199a51702f024a661686d6cc3f2e7d7fa",
+          "binaries": {
+            "verus": "bin/verus"
+          },
+          "download_size_bytes": 33586220
+        },
+        "aarch64-pc-windows-gnu": {
+          "url": "https://github.com/verus-lang/verus/releases/download/release/rolling/0.2026.12.11.db8bdff/verus-0.2026.12.11.db8bdff-arm64-win.zip",
+          "sha256": "a31aa5707733973d20662c35bd02b0b2d5e06fb251415e5fff76d71780dc302c",
+          "binaries": {
+            "verus": "bin/verus.exe"
+          },
+          "download_size_bytes": 27875112
+        },
+        "i686-linux-gnu": {
+          "url": "https://github.com/verus-lang/verus/releases/download/release/rolling/0.2026.12.11.db8bdff/verus-0.2026.12.11.db8bdff-x86-linux.zip",
+          "sha256": "779190d6ca62f2983f19481d463f92100047687fa9b6dd0eaaf09fe0fea989f7",
+          "binaries": {
+            "verus": "bin/verus"
+          },
+          "download_size_bytes": 40333375
+        },
+        "i686-apple-darwin": {
+          "url": "https://github.com/verus-lang/verus/releases/download/release/rolling/0.2026.12.11.db8bdff/verus-0.2026.12.11.db8bdff-x86-macos.zip",
+          "sha256": "26d9704919b82f823ff5b63b4514301d7d33d701b25261708c0a82ecdfeccb67",
+          "binaries": {
+            "verus": "bin/verus"
+          },
+          "download_size_bytes": 44585893
+        },
+        "i686-pc-windows-gnu": {
+          "url": "https://github.com/verus-lang/verus/releases/download/release/rolling/0.2026.12.11.db8bdff/verus-0.2026.12.11.db8bdff-x86-win.zip",
+          "sha256": "e1a791d36d3e46f6ae549135b615b20fa2de45428b9e91f71ec51c5d5dc2ea2c",
+          "binaries": {
+            "verus": "bin/verus.exe"
+          },
+          "download_size_bytes": 29742568
+        }
+      }
     }
   },
   "license": "MIT"
