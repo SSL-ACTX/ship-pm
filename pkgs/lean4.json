@@ -182,6 +182,51 @@
           "download_size_bytes": 991785494
         }
       }
+    },
+    "4.37.0": {
+      "channel": "stable",
+      "targets": {
+        "x86_64-apple-darwin": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0/lean-4.37.0-darwin.zip",
+          "sha256": "98f08a2bbaee6cdc6c35e2987cf3f4621e5aeea1bff0c59b9e73ad5f304c235b",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 987076694
+        },
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0/lean-4.37.0-darwin_aarch64.zip",
+          "sha256": "22a9cc9e9455c02ffa94cbdc6ba4159a8e947785cb95772b536f84efd7337c1d",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 973461828
+        },
+        "x86_64-linux-gnu": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0/lean-4.37.0-linux.zip",
+          "sha256": "aba0baaef9b6d0bbf98a512ffc3c00eb0902a1c2ed51abf150a684b6d057f06f",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 1017495917
+        },
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0/lean-4.37.0-linux_aarch64.zip",
+          "sha256": "5c81efcac349b67655a1d377f0031e860373e5cd242150b713cff2643603303c",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 1021619253
+        },
+        "x86_64-pc-windows-gnu": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.37.0/lean-4.37.0-windows.zip",
+          "sha256": "549861eabe3115f8af3dcfffb72a0c92e768ae17a9df1900c0c719d5d49d2b73",
+          "binaries": {
+            "lean4": "bin/lean4.exe"
+          },
+          "download_size_bytes": 991911423
+        }
+      }
     }
   },
   "homepage": "https://lean-lang.org",
