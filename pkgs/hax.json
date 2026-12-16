@@ -31,6 +31,35 @@
           "download_size_bytes": 4865432
         }
       }
+    },
+    "cargo-hax-v0.5.1": {
+      "channel": "stable",
+      "targets": {
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/pereq-dev/hax/releases/download/cargo-hax-v0.5.1/cargo-hax-aarch64-apple-darwin.tar.zst",
+          "sha256": "fd7716eb410bcdf67b63e54da6857ba523f303c26c5f8fa9f8dcf0c06f91f9f1",
+          "binaries": {
+            "hax": "bin/hax"
+          },
+          "download_size_bytes": 4467110
+        },
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/pereq-dev/hax/releases/download/cargo-hax-v0.5.1/cargo-hax-aarch64-unknown-linux-gnu.tar.zst",
+          "sha256": "618e430d96a855bfa2fca1a68354c343e9931c5b9d623e29167ccdcb048ac8e3",
+          "binaries": {
+            "hax": "bin/hax"
+          },
+          "download_size_bytes": 4866708
+        },
+        "x86_64-linux-gnu": {
+          "url": "https://github.com/pereq-dev/hax/releases/download/cargo-hax-v0.5.1/cargo-hax-x86_64-unknown-linux-gnu.tar.zst",
+          "sha256": "5ac30d212d682b9e4f83ae7de3611b03a9e1eb716a7c308909c166418e3941a9",
+          "binaries": {
+            "hax": "bin/hax"
+          },
+          "download_size_bytes": 4861329
+        }
+      }
     }
   },
   "homepage": "https://hax.cryspen.com",
