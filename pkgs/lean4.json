@@ -227,6 +227,51 @@
           "download_size_bytes": 991911423
         }
       }
+    },
+    "4.38.0-rc1": {
+      "channel": "prerelease",
+      "targets": {
+        "x86_64-apple-darwin": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.38.0-rc1/lean-4.38.0-rc1-darwin.zip",
+          "sha256": "4b74148d951503760a212e2acbd0e0e5cf8aa521ce9a4b1cff09ba46e1247cba",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 1021922438
+        },
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.38.0-rc1/lean-4.38.0-rc1-darwin_aarch64.zip",
+          "sha256": "01cbfd2c759045ad665a406c4c0a57a3cb7cd6563c346514babcf04ea6e05d4c",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 1008651402
+        },
+        "x86_64-linux-gnu": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.38.0-rc1/lean-4.38.0-rc1-linux.zip",
+          "sha256": "138a6e0ead04566db8125807d62033adc975033cb11020ca1bfc2fb7c9f9b666",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 1053639197
+        },
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.38.0-rc1/lean-4.38.0-rc1-linux_aarch64.zip",
+          "sha256": "3cf5336c74a83b9215f380b9af5d38b90a45a80967c5cf5f1af78ff57a215e16",
+          "binaries": {
+            "lean4": "bin/lean4"
+          },
+          "download_size_bytes": 1058674049
+        },
+        "x86_64-pc-windows-gnu": {
+          "url": "https://github.com/leanprover/lean4/releases/download/v4.38.0-rc1/lean-4.38.0-rc1-windows.zip",
+          "sha256": "ee42bff6af37b9871790b80ba9849d9e30bf77fade46400f9e1a8e688c636065",
+          "binaries": {
+            "lean4": "bin/lean4.exe"
+          },
+          "download_size_bytes": 1030997672
+        }
+      }
     }
   },
   "homepage": "https://lean-lang.org",
