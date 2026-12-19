@@ -24,24 +24,24 @@
         }
       }
     },
-    "nightly-2026.12.18-ab0f217": {
+    "nightly-2026.12.19-ab0f217": {
       "channel": "nightly",
       "targets": {
         "aarch64-linux-gnu": {
-          "url": "https://github.com/AeneasVerif/aeneas/releases/download/nightly-2026.12.18-ab0f217/aeneas-linux-aarch64.tar.gz",
-          "sha256": "025e43e2b8e72119832ac1c5806f44e8e93931ac56a19a6ec5c3e88dca82686d",
+          "url": "https://github.com/AeneasVerif/aeneas/releases/download/nightly-2026.12.19-ab0f217/aeneas-linux-aarch64.tar.gz",
+          "sha256": "c8dd2dbbead2a790e943721091a7289b100e100e9c546d2358faa29bc254404b",
           "binaries": {
             "aeneas": "bin/aeneas"
           },
-          "download_size_bytes": 160886686
+          "download_size_bytes": 160886352
         },
         "aarch64-apple-darwin": {
-          "url": "https://github.com/AeneasVerif/aeneas/releases/download/nightly-2026.12.18-ab0f217/aeneas-macos-aarch64.tar.gz",
-          "sha256": "eed0f5acd78ed4bec99c7c7ac9e63b2689c9c6c1e0809e56d30f667e73243f19",
+          "url": "https://github.com/AeneasVerif/aeneas/releases/download/nightly-2026.12.19-ab0f217/aeneas-macos-aarch64.tar.gz",
+          "sha256": "b2f72be34687c4e6b17a5239cf2fb5607f52b7be52e5aa3723185d86e2e13b1c",
           "binaries": {
             "aeneas": "bin/aeneas"
           },
-          "download_size_bytes": 158281330
+          "download_size_bytes": 158281261
         }
       }
     }
