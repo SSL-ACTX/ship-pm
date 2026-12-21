@@ -92,6 +92,51 @@
           "download_size_bytes": 1688216
         }
       }
+    },
+    "v5.19.0": {
+      "channel": "stable",
+      "targets": {
+        "x86_64-linux-gnu": {
+          "url": "https://github.com/msoos/cryptominisat/releases/download/release/v5.19.0/cryptominisat5-v5.19.0-linux-amd64.tar.gz",
+          "sha256": "00e6b3a3f86d7f849158de1e4c74e81a786fc7262c2ef4de74663f5f5fee7212",
+          "binaries": {
+            "cryptominisat": "bin/cryptominisat"
+          },
+          "download_size_bytes": 2734418
+        },
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/msoos/cryptominisat/releases/download/release/v5.19.0/cryptominisat5-v5.19.0-linux-arm64.tar.gz",
+          "sha256": "2313d94dd5b33d68e5ec1a19ffd5bdf9ec433d457a5d25a1e9e3bc9a3ef13d59",
+          "binaries": {
+            "cryptominisat": "bin/cryptominisat"
+          },
+          "download_size_bytes": 2432319
+        },
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/msoos/cryptominisat/releases/download/release/v5.19.0/cryptominisat5-v5.19.0-mac-arm64.tar.gz",
+          "sha256": "364fd9891cfdec141b9e6eaaa08f94b6a01223b0f3e9e645ccc83c9374875e07",
+          "binaries": {
+            "cryptominisat": "bin/cryptominisat"
+          },
+          "download_size_bytes": 1408584
+        },
+        "x86_64-apple-darwin": {
+          "url": "https://github.com/msoos/cryptominisat/releases/download/release/v5.19.0/cryptominisat5-v5.19.0-mac-x86_64.tar.gz",
+          "sha256": "4003914515c7b8704f032ba00511c5ffb3a8b8739ac49f1f27e73dad9b47681a",
+          "binaries": {
+            "cryptominisat": "bin/cryptominisat"
+          },
+          "download_size_bytes": 1597741
+        },
+        "x86_64-pc-windows-gnu": {
+          "url": "https://github.com/msoos/cryptominisat/releases/download/release/v5.19.0/cryptominisat5-v5.19.0-windows-x86_64.zip",
+          "sha256": "bc53526746d5a8cefffe1e9eadb6ed75cc66ae6d1dd7f616bb3333b5f16ef4dc",
+          "binaries": {
+            "cryptominisat": "bin/cryptominisat.exe"
+          },
+          "download_size_bytes": 1699599
+        }
+      }
     }
   },
   "homepage": "https://www.msoos.org"
