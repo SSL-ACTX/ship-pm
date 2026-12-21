@@ -227,6 +227,59 @@
           "download_size_bytes": 280565390
         }
       }
+    },
+    "2026.12.20": {
+      "channel": "stable",
+      "targets": {
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.20/fstar-v2026.12.20-Darwin-arm64.tar.gz",
+          "sha256": "67a0145e6028be25656bd9ea31f2a0a373212a41c855a1e1c862739aff9a34e4",
+          "binaries": {
+            "fstar": "bin/fstar"
+          },
+          "download_size_bytes": 134618418
+        },
+        "x86_64-apple-darwin": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.20/fstar-v2026.12.20-Darwin-x86_64.tar.gz",
+          "sha256": "0dfae54ee34ed71e3818d2776f68ad9779e1c30bfef940075ffa87c046621815",
+          "binaries": {
+            "fstar": "bin/fstar"
+          },
+          "download_size_bytes": 138060574
+        },
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.20/fstar-v2026.12.20-Linux-aarch64.tar.gz",
+          "sha256": "79c90acc9d49b0331d51c186bb3022659b8666b85f6c9ab222a4080382b53231",
+          "binaries": {
+            "fstar": "bin/fstar"
+          },
+          "download_size_bytes": 149629400
+        },
+        "x86_64-linux-gnu": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.20/fstar-v2026.12.20-Linux-x86_64.tar.gz",
+          "sha256": "332b0cf86a467dc4c1f90ca909fa2cba11f7155ca610d72c96d42329d0e4dcc7",
+          "binaries": {
+            "fstar": "bin/fstar"
+          },
+          "download_size_bytes": 149388376
+        },
+        "aarch64-pc-windows-gnu": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.20/fstar-v2026.12.20-Windows_NT-aarch64.zip",
+          "sha256": "c53c78cfb71bcdf751b14883f6ee469969399c7dc8a1fa02541426700f353bd6",
+          "binaries": {
+            "fstar": "bin/fstar.exe"
+          },
+          "download_size_bytes": 168544826
+        },
+        "x86_64-pc-windows-gnu": {
+          "url": "https://github.com/FStarLang/FStar/releases/download/v2026.12.20/fstar-v2026.12.20-Windows_NT-x86_64.zip",
+          "sha256": "a79efaa60febeea37ca3937dc62615134af65712915eb67cd861bd16f742bee3",
+          "binaries": {
+            "fstar": "bin/fstar.exe"
+          },
+          "download_size_bytes": 168616932
+        }
+      }
     }
   },
   "homepage": "https://fstar-lang.org",
