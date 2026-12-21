@@ -47,6 +47,51 @@
           "download_size_bytes": 8474793
         }
       }
+    },
+    "0.19.4": {
+      "channel": "prerelease",
+      "targets": {
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/elm/compiler/releases/download/0.19.4/elm-0.19.4-linux-arm.gz",
+          "sha256": "95ba6e13057df80974892bd44a926263601fbfafeb1861a56a456cf6393aa1f0",
+          "binaries": {
+            "elm": "bin/elm"
+          },
+          "download_size_bytes": 12203831
+        },
+        "x86_64-linux-gnu": {
+          "url": "https://github.com/elm/compiler/releases/download/0.19.4/elm-0.19.4-linux-x64.gz",
+          "sha256": "f1358d8a618acb9d6e13343fdeb65941ac1153beebe353074a5e2d85b163f7b1",
+          "binaries": {
+            "elm": "bin/elm"
+          },
+          "download_size_bytes": 11344900
+        },
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/elm/compiler/releases/download/0.19.4/elm-0.19.4-mac-arm.gz",
+          "sha256": "e89cee00774ca0d0c2c682f82174afffeff437ebccb2da27f27a31b166e397e5",
+          "binaries": {
+            "elm": "bin/elm"
+          },
+          "download_size_bytes": 15267725
+        },
+        "x86_64-apple-darwin": {
+          "url": "https://github.com/elm/compiler/releases/download/0.19.4/elm-0.19.4-mac-x64.gz",
+          "sha256": "a50797e88dbbfe9454987c28c3d4190932004cb2c4d0fcb4dccff5c839dc8578",
+          "binaries": {
+            "elm": "bin/elm"
+          },
+          "download_size_bytes": 4516716
+        },
+        "x86_64-pc-windows-gnu": {
+          "url": "https://github.com/elm/compiler/releases/download/0.19.4/elm-0.19.4-windows-x64.gz",
+          "sha256": "9294207cec2498d8d750671578347c18f5e76d820a3a155334d0c1cd4a42e182",
+          "binaries": {
+            "elm": "bin/elm.exe"
+          },
+          "download_size_bytes": 8563012
+        }
+      }
     }
   },
   "homepage": "https://elm-lang.org/",
