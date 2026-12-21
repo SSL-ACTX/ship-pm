@@ -55,6 +55,59 @@
           "download_size_bytes": 11864384
         }
       }
+    },
+    "1.5.0": {
+      "channel": "stable",
+      "targets": {
+        "aarch64-linux-gnu": {
+          "url": "https://github.com/cvc5/cvc5/releases/download/cvc5-1.5.0/cvc5-Linux-arm64-libcxx-shared.zip",
+          "sha256": "d9dbf3734e58c0a39e4d150cebd0a43ee41c8d70095be1b140911b082961650b",
+          "binaries": {
+            "cvc5": "bin/cvc5"
+          },
+          "download_size_bytes": 34560675
+        },
+        "x86_64-linux-gnu": {
+          "url": "https://github.com/cvc5/cvc5/releases/download/cvc5-1.5.0/cvc5-Linux-x86_64-libcxx-shared.zip",
+          "sha256": "d4fbc8d655eaa1df86dd3aeae15111b82d88512006a42c55abb39e406cf0f635",
+          "binaries": {
+            "cvc5": "bin/cvc5"
+          },
+          "download_size_bytes": 38038481
+        },
+        "aarch64-apple-darwin": {
+          "url": "https://github.com/cvc5/cvc5/releases/download/cvc5-1.5.0/cvc5-macOS-arm64-shared-gpl.zip",
+          "sha256": "85450d8fc0feeed8e2c5093890fe7d895bdde10ba06c85b7ae9c3ea9d38ca21f",
+          "binaries": {
+            "cvc5": "bin/cvc5"
+          },
+          "download_size_bytes": 42649079
+        },
+        "x86_64-apple-darwin": {
+          "url": "https://github.com/cvc5/cvc5/releases/download/cvc5-1.5.0/cvc5-macOS-x86_64-shared-gpl.zip",
+          "sha256": "9c5c28c75b508cc2ce3f4eaf90d195966f28abb8241e3f6e7020527b20453593",
+          "binaries": {
+            "cvc5": "bin/cvc5"
+          },
+          "download_size_bytes": 48626144
+        },
+        "aarch64-pc-windows-gnu": {
+          "url": "https://github.com/cvc5/cvc5/releases/download/cvc5-1.5.0/cvc5-Win64-arm64-shared.zip",
+          "sha256": "e4d1bbdb91f1c7f22a3d623e6ee1a4a8b9b0b17fe1cb73851ddd3869edbab42f",
+          "binaries": {
+            "cvc5": "bin/cvc5.exe"
+          },
+          "download_size_bytes": 11245139
+        },
+        "x86_64-pc-windows-gnu": {
+          "url": "https://github.com/cvc5/cvc5/releases/download/cvc5-1.5.0/cvc5-Win64-x86_64-shared.zip",
+          "sha256": "d30c2bad7da3f31c9ac088567c8b569c0f8891291f52766ddfd61f39bacc8ffa",
+          "binaries": {
+            "cvc5": "bin/cvc5.exe"
+          },
+          "download_size_bytes": 12078771
+        }
+      }
     }
   }
 }
