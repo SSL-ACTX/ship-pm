@@ -50,22 +50,22 @@ static struct dirent ent_termux = {
     .d_name = "com.termux"
 };
 
+static int resolving = 0;
+
 static void resolve_symbols(void) {
-    if (!libc_opendir) {
-        void *h = dlopen("/data/data/com.termux/files/usr/glibc/lib/libc.so.6", RTLD_LAZY | RTLD_GLOBAL);
-        if (h) {
-            libc_opendir = (DIR *(*)(const char *))dlsym(h, "opendir");
-            libc_readdir = (struct dirent *(*)(DIR *))dlsym(h, "readdir");
-            libc_closedir = (int (*)(DIR *))dlsym(h, "closedir");
-            libc_stat = (int (*)(const char *, struct stat *))dlsym(h, "stat");
-            libc_lstat = (int (*)(const char *, struct stat *))dlsym(h, "lstat");
-            libc_access = (int (*)(const char *, int))dlsym(h, "access");
-            libc_open = (int (*)(const char *, int, ...))dlsym(h, "open");
-            libc_openat = (int (*)(int, const char *, int, ...))dlsym(h, "openat");
-            libc_fopen = (FILE *(*)(const char *, const char *))dlsym(h, "fopen");
-            libc_realpath = (char *(*)(const char *, char *))dlsym(h, "realpath");
-        }
-    }
+    if (libc_opendir || resolving) return;
+    resolving = 1;
+    libc_opendir = (DIR *(*)(const char *))dlsym(RTLD_NEXT, "opendir");
+    libc_readdir = (struct dirent *(*)(DIR *))dlsym(RTLD_NEXT, "readdir");
+    libc_closedir = (int (*)(DIR *))dlsym(RTLD_NEXT, "closedir");
+    libc_stat = (int (*)(const char *, struct stat *))dlsym(RTLD_NEXT, "stat");
+    libc_lstat = (int (*)(const char *, struct stat *))dlsym(RTLD_NEXT, "lstat");
+    libc_access = (int (*)(const char *, int))dlsym(RTLD_NEXT, "access");
+    libc_open = (int (*)(const char *, int, ...))dlsym(RTLD_NEXT, "open");
+    libc_openat = (int (*)(int, const char *, int, ...))dlsym(RTLD_NEXT, "openat");
+    libc_fopen = (FILE *(*)(const char *, const char *))dlsym(RTLD_NEXT, "fopen");
+    libc_realpath = (char *(*)(const char *, char *))dlsym(RTLD_NEXT, "realpath");
+    resolving = 0;
 }
 
 static const char *redirect_path(const char *pathname, char *buf, size_t buflen) {

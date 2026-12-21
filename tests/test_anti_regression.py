@@ -284,5 +284,42 @@ class TestInstallStoreCleanup(unittest.TestCase):
             self.assertTrue(old_binary.is_file())
 
 
+class TestTermuxGlibcShimRegression(unittest.TestCase):
+    """Ensure Termux glibc shim avoids re-entrant dlopen and rebuilds on source updates."""
+
+    def test_shim_uses_rtld_next_without_dlopen(self):
+        """Regression test: calling dlopen inside open/access recurses with mimalloc."""
+        c_source = (
+            Path(__file__).resolve().parent.parent
+            / "ship"
+            / "runtime"
+            / "c"
+            / "termux-glibc-shim.c"
+        )
+        source_text = c_source.read_text(encoding="utf-8")
+        self.assertIn("RTLD_NEXT", source_text)
+        self.assertNotIn("dlopen(", source_text)
+
+    def test_compiled_artifact_freshness_check(self):
+        import os
+
+        from ship.runtime.termux import _is_compiled_artifact_fresh
+
+        with tempfile.TemporaryDirectory() as temporary_dir:
+            tmp = Path(temporary_dir)
+            src = tmp / "shim.c"
+            bin_path = tmp / "shim.so"
+            src.write_text("// v1", encoding="utf-8")
+            self.assertFalse(_is_compiled_artifact_fresh(bin_path, src))
+
+            bin_path.write_bytes(b"elf")
+            os.utime(src, (1000, 1000))
+            os.utime(bin_path, (2000, 2000))
+            self.assertTrue(_is_compiled_artifact_fresh(bin_path, src))
+
+            os.utime(src, (3000, 3000))
+            self.assertFalse(_is_compiled_artifact_fresh(bin_path, src))
+
+
 if __name__ == "__main__":
     unittest.main()

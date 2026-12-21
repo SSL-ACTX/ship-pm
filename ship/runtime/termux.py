@@ -23,6 +23,15 @@ def termux_glibc_prefix() -> Path:
     return get_active_profile().paths.glibc_prefix
 
 
+def _is_compiled_artifact_fresh(binary_path: Path, source_path: Path) -> bool:
+    """Return True if binary_path exists and is at least as new as source_path."""
+    if not binary_path.is_file():
+        return False
+    if not source_path.is_file():
+        return True
+    return binary_path.stat().st_mtime >= source_path.stat().st_mtime
+
+
 def ensure_termux_trampoline_loader(
     architecture: str | None = None,
     report: PatchReport | None = None,
@@ -33,10 +42,12 @@ def ensure_termux_trampoline_loader(
     if arch != "aarch64":
         return None
 
+    c_source = Path(__file__).parent / "c" / f"ld-termux-{arch}.c"
+
     profile = get_active_profile()
     target_dir = profile.paths.prefix / "share" / "ship" / "runtime"
     trampoline_bin = target_dir / f"ld-termux-{arch}.so.1"
-    if trampoline_bin.is_file():
+    if _is_compiled_artifact_fresh(trampoline_bin, c_source):
         return trampoline_bin
 
     local_target = (
@@ -47,10 +58,9 @@ def ensure_termux_trampoline_loader(
         / "runtime"
         / f"ld-termux-{arch}.so.1"
     )
-    if local_target.is_file():
+    if _is_compiled_artifact_fresh(local_target, c_source):
         return local_target
 
-    c_source = Path(__file__).parent / "c" / f"ld-termux-{arch}.c"
     if not c_source.is_file():
         return None
 
@@ -96,9 +106,11 @@ def ensure_termux_glibc_shim(report: PatchReport | None = None) -> Path | None:
     if not profile.is_termux:
         return None
 
+    c_source = Path(__file__).parent / "c" / "termux-glibc-shim.c"
+
     target_dir = profile.paths.prefix / "share" / "ship" / "runtime"
     shim_bin = target_dir / "libtermux_glibc_shim.so"
-    if shim_bin.is_file():
+    if _is_compiled_artifact_fresh(shim_bin, c_source):
         return shim_bin
 
     local_target = (
@@ -109,10 +121,9 @@ def ensure_termux_glibc_shim(report: PatchReport | None = None) -> Path | None:
         / "runtime"
         / "libtermux_glibc_shim.so"
     )
-    if local_target.is_file():
+    if _is_compiled_artifact_fresh(local_target, c_source):
         return local_target
 
-    c_source = Path(__file__).parent / "c" / "termux-glibc-shim.c"
     if not c_source.is_file():
         return None
 
