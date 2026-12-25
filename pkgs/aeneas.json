@@ -24,32 +24,32 @@
         }
       }
     },
-    "nightly-2026.12.24-e70d34e": {
+    "nightly-2026.12.25-e70d34e": {
       "channel": "nightly",
       "targets": {
         "aarch64-linux-gnu": {
-          "url": "https://github.com/AeneasVerif/aeneas/releases/download/nightly-2026.12.24-e70d34e/aeneas-linux-aarch64.tar.gz",
-          "sha256": "a1684aa5e3f50410756faad7f3b5c88d7257ccb7c7dff67736cf2ff79b00eb58",
+          "url": "https://github.com/AeneasVerif/aeneas/releases/download/nightly-2026.12.25-e70d34e/aeneas-linux-aarch64.tar.gz",
+          "sha256": "252e541d1ae72f79284dbca8afce8774b3f93eb5847c4cdc3be929ea03c62090",
           "binaries": {
             "aeneas": "bin/aeneas"
           },
-          "download_size_bytes": 160892151
+          "download_size_bytes": 160892331
         },
         "x86_64-linux-gnu": {
-          "url": "https://github.com/AeneasVerif/aeneas/releases/download/nightly-2026.12.24-e70d34e/aeneas-linux-x86_64.tar.gz",
-          "sha256": "f23699501b10209661fd5f21882d1d51f474cb82cee581a7829e5e7ebeff2607",
+          "url": "https://github.com/AeneasVerif/aeneas/releases/download/nightly-2026.12.25-e70d34e/aeneas-linux-x86_64.tar.gz",
+          "sha256": "502229a28cd1fe4fc271c33c68d1ef92234e277473235d4925d3a2143160bb6a",
           "binaries": {
             "aeneas": "bin/aeneas"
           },
-          "download_size_bytes": 160386559
+          "download_size_bytes": 160382865
         },
         "aarch64-apple-darwin": {
-          "url": "https://github.com/AeneasVerif/aeneas/releases/download/nightly-2026.12.24-e70d34e/aeneas-macos-aarch64.tar.gz",
-          "sha256": "3647b5d8bf97167a28925e8b5ae9a713f21ee30b99879d2a41998fbad2917c4d",
+          "url": "https://github.com/AeneasVerif/aeneas/releases/download/nightly-2026.12.25-e70d34e/aeneas-macos-aarch64.tar.gz",
+          "sha256": "ff66c7d239dcc0f224def3f9267b0dc4615e5a9de505a9350c931e7f30bca79c",
           "binaries": {
             "aeneas": "bin/aeneas"
           },
-          "download_size_bytes": 158291155
+          "download_size_bytes": 158294573
         }
       }
     }
